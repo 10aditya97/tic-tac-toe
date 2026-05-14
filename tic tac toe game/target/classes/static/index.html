@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Team Tic Tac Toe</title>
+    <link rel="stylesheet" href="/styles.css"/>
+</head>
+<body>
+<main class="shell">
+    <header class="header">
+        <h1>Team Tic Tac Toe</h1>
+        <p class="tagline">Create a room, share the invite link, play in the browser.</p>
+    </header>
+
+    <section id="screen-home" class="panel">
+        <div class="actions">
+            <button type="button" id="btn-create" class="btn primary">Create game</button>
+        </div>
+        <div class="divider">or</div>
+        <form id="form-join" class="join-form">
+            <label for="input-room">Room ID</label>
+            <input id="input-room" name="room" autocomplete="off" placeholder="paste room id"/>
+            <button type="submit" class="btn">Join game</button>
+        </form>
+        <p id="home-error" class="error" hidden></p>
+    </section>
+
+    <section id="screen-game" class="panel" hidden>
+        <div class="game-meta">
+            <span>Room: <strong id="game-room"></strong></span>
+            <button type="button" id="btn-copy" class="btn secondary small">Copy invite link</button>
+        </div>
+        <span id="banner-offline" class="banner" hidden>Disconnected — use Back then reconnect.</span>
+        <p id="game-status" class="status large"></p>
+        <div id="board" class="board" aria-label="Tic tac toe board"></div>
+        <div class="footer-actions">
+            <button type="button" id="btn-back" class="btn ghost">Back</button>
+            <button type="button" id="btn-new" class="btn secondary">New game</button>
+        </div>
+    </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
